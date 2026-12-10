@@ -41,7 +41,7 @@ It covers FY23 to FY25 (12 quarters) from the company's quarterly reports and ad
 
 - **Data cleaning:** the starting files had quarter labels shifted by a year and mostly empty KPI columns. I rebuilt the dataset from the 8 quarterly reports (P&L, KPIs, debt and capex, balance sheet) and cross-checked overlapping quarters between reports. Every P&L subtotal matches the reported figures, and annual revenue matches the reported totals.
 - **Data model:** a fiscal-year date table (April to March) related to the quarterly fact tables, with a measures table.
-- **DAX:** YoY comparisons, period-end snapshot measures, price vs volume effect, cash runway, an EBITDA-to-PAT bridge, and a scenario engine driven by four what-if slicers. See [`docs/DAX_measures.md`](scripts/DAX_measures.md).
+- **DAX:** YoY comparisons, period-end snapshot measures, price vs volume effect, cash runway, an EBITDA-to-PAT bridge, and a scenario engine driven by four what-if slicers. See (scripts/DAX_measures.md).
 - **Forecast:** straight-line trends fitted on 8 quarters (Q1 FY24 to Q4 FY25). PAT is built from its components (EBITDA − D&A − interest), with a second direct-trend line and an 80% band for comparison.
 - **Design:** conclusion-style titles, reference labels with YoY changes, consistent colour language (red for loss/risk, navy for operating metrics, green for improvement), and Base/Bear/Bull bookmarks.
 
